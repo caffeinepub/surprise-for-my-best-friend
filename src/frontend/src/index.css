@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/assets/fonts/PlayfairDisplay.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Parisienne";
+  src: url("/assets/fonts/Parisienne.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 1rem;
+
+    /* Page background: pink gradient handled via CSS */
+    --background: 0.95 0.04 355;
+    --foreground: 0.2 0.01 350;
+
+    /* Card / popover: white */
+    --card: 1 0 0;
+    --card-foreground: 0.2 0.01 350;
+    --popover: 1 0 0;
+    --popover-foreground: 0.2 0.01 350;
+
+    /* Primary: deep pink/magenta #B1144A -> oklch ~0.42 0.22 6 */
+    --primary: 0.42 0.22 6;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary: lighter pink */
+    --secondary: 0.92 0.04 355;
+    --secondary-foreground: 0.42 0.22 6;
+
+    /* Muted */
+    --muted: 0.95 0.02 355;
+    --muted-foreground: 0.55 0.05 355;
+
+    /* Accent: CTA gradient start #FF6FA3 -> oklch ~0.72 0.20 358 */
+    --accent: 0.72 0.2 358;
+    --accent-foreground: 1 0 0;
+
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Border / input / ring */
+    --border: 0.88 0.04 355;
+    --input: 0.88 0.04 355;
+    --ring: 0.72 0.2 358;
+
+    /* Chart - confetti colors */
+    --chart-1: 0.87 0.17 85; /* #FFD166 warm yellow */
+    --chart-2: 0.75 0.17 160; /* #06D6A0 teal */
+    --chart-3: 0.5 0.15 225; /* #118AB2 blue */
+    --chart-4: 0.62 0.22 10; /* #EF476F red-pink */
+    --chart-5: 0.72 0.2 358; /* #FF6FA3 pink */
+
+    /* Sidebar tokens */
+    --sidebar: 0.95 0.04 355;
+    --sidebar-foreground: 0.2 0.01 350;
+    --sidebar-primary: 0.42 0.22 6;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.88 0.06 355;
+    --sidebar-accent-foreground: 0.42 0.22 6;
+    --sidebar-border: 0.88 0.04 355;
+    --sidebar-ring: 0.72 0.2 358;
+  }
+
+  .dark {
+    --background: 0.15 0.02 355;
+    --foreground: 0.95 0.01 355;
+    --card: 0.22 0.03 355;
+    --card-foreground: 0.95 0.01 355;
+    --popover: 0.22 0.03 355;
+    --popover-foreground: 0.95 0.01 355;
+    --primary: 0.72 0.2 358;
+    --primary-foreground: 0.15 0.02 355;
+    --secondary: 0.3 0.04 355;
+    --secondary-foreground: 0.95 0.01 355;
+    --muted: 0.3 0.04 355;
+    --muted-foreground: 0.65 0.05 355;
+    --accent: 0.42 0.22 6;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.704 0.191 22.216;
+    --destructive-foreground: 0.205 0 0;
+    --border: 1 0 0 / 10%;
+    --input: 1 0 0 / 15%;
+    --ring: 0.72 0.2 358;
+    --sidebar: 0.22 0.03 355;
+    --sidebar-foreground: 0.95 0.01 355;
+    --sidebar-primary: 0.72 0.2 358;
+    --sidebar-primary-foreground: 0.15 0.02 355;
+    --sidebar-accent: 0.3 0.04 355;
+    --sidebar-accent-foreground: 0.95 0.01 355;
+    --sidebar-border: 1 0 0 / 10%;
+    --sidebar-ring: 0.72 0.2 358;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #f7c3d1 0%, #f06a8f 100%);
+    background-attachment: fixed;
+  }
+}
